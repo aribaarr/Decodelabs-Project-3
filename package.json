@@ -1,0 +1,13 @@
+{
+  "name": "decodelabs-project-3",
+  "version": "1.0.0",
+  "description": "DecodeLabs Week 3 - Database Integration with CRUD Operations",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.7"
+  }
+}
